@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Will you be my Valentine, Mina? 💕</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="hearts-container" aria-hidden="true"></div>
+  <div id="balloons-container" aria-hidden="true"></div>
+  <div id="cursor-hearts" aria-hidden="true"></div>
+  <div id="confetti-container" aria-hidden="true"></div>
+  <div id="wrong-flash" class="wrong-flash" aria-hidden="true"></div>
+
+  <main class="card">
+    <div class="card-inner">
+      <div class="photo-wrap">
+        <img src="assets/couple.png" alt="Us" class="couple-photo" />
+        <div class="photo-shine"></div>
+      </div>
+      <h1 class="headline">Mina, will you be my Valentine?</h1>
+      <p class="subtitle">Say yes and make my day! 💝</p>
+
+      <div class="buttons-wrap">
+        <button type="button" id="btn-yes" class="btn btn-yes">Yes!</button>
+        <button type="button" id="btn-no" class="btn btn-no">No</button>
+      </div>
+    </div>
+  </main>
+
+  <div id="success-overlay" class="overlay hidden">
+    <div class="success-card">
+      <div class="success-photo-wrap">
+        <img src="assets/couple.png" alt="Us" class="success-photo" />
+      </div>
+      <h2>Yay, Mina! 💖</h2>
+      <p>You just made me the happiest person ever!</p>
+      <span class="celebration">🎉 💕 🎈</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
